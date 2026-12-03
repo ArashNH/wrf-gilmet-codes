@@ -226,8 +226,6 @@ Filled colours show 2 m relative humidity (10–100 %), computed from `Q2`, `T2`
 
 Convective available potential energy from the `CAPE_2D` field of the WRF output (100–4000 J/kg; maxima ≥ 500 J/kg labelled). The step is skipped with a message if `CAPE_2D` is not in `wrfout`.
 
-<p align="center"><img src="images/plots/cape.png" width="600" alt="CAPE map for Gilan"></p>
-
 ### Station CSV exports
 
 `--export-csv` (also part of `--plot-all`) extracts values for **28 Gilan stations** at the nearest d02 grid point. Each row also reports the grid point's coordinates, its height, and the horizontal (km) and vertical (m) distance to the station.
