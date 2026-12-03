@@ -125,6 +125,18 @@ The script currently plots **15 map parameters**. Each has a `--plot-<ID>` flag.
 
 ### Parameter examples
 
+### Animations
+
+Every parameter also gets an animated GIF of all its frames (`<ID>_animation.gif`, 2 s per frame), created at the end of each plotting step. Examples:
+
+<table>
+  <tr>
+    <td align="center"><b>2 m temperature</b><br><img src="images/gifs/T2m.gif" width="260" alt="Animated 2 m temperature forecast"></td>
+    <td align="center"><b>accumulated precipitation</b><br><img src="images/gifs/pr_ac.gif" width="260" alt="Animated 3-hour precipitation forecast"></td>
+    <td align="center"><b>10 m wind &amp; 2 m RH</b><br><img src="images/gifs/10w2rh.gif" width="260" alt="Animated 10 m wind and 2 m relative humidity forecast"></td>
+  </tr>
+</table>
+
 #### 2 m temperature — `T2m`
 
 Hourly 2 m air temperature (f000 onward). Colours every 1 °C from −10 to 55 °C, dashed red isotherms every 4 °C; local maxima (≥ 15 °C, red) and minima (≤ 20 °C, blue) are labelled.
@@ -214,18 +226,6 @@ Filled colours show 2 m relative humidity (10–100 %), computed from `Q2`, `T2`
 Convective available potential energy from the `CAPE_2D` field of the WRF output (100–4000 J/kg; maxima ≥ 500 J/kg labelled). The step is skipped with a message if `CAPE_2D` is not in `wrfout`.
 
 <p align="center"><img src="images/plots/cape.png" width="600" alt="CAPE map for Gilan"></p>
-
-### Animations
-
-Every parameter also gets an animated GIF of all its frames (`<ID>_animation.gif`, 2 s per frame), created at the end of each plotting step. Examples:
-
-<table>
-  <tr>
-    <td align="center"><b>2 m temperature</b><br><img src="images/gifs/T2m.gif" width="260" alt="Animated 2 m temperature forecast"></td>
-    <td align="center"><b>3-hour precipitation</b><br><img src="images/gifs/pr03.gif" width="260" alt="Animated 3-hour precipitation forecast"></td>
-    <td align="center"><b>10 m wind &amp; 2 m RH</b><br><img src="images/gifs/10w2rh.gif" width="260" alt="Animated 10 m wind and 2 m relative humidity forecast"></td>
-  </tr>
-</table>
 
 ### Station CSV exports
 
