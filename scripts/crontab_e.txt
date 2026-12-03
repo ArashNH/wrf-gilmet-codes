@@ -1,0 +1,9 @@
+0 1 * * * /usr/bin/timeout -k 5m 10h /root/wrf_project/notebooks/run_pipeline.sh >> /root/wrf_project/notebooks/logs/pipeline_$(date +\%Y-\%m-\%d).log 2>&1
+15,45 6,7 * * * /usr/bin/timeout -k 5m 10h /usr/bin/python /root/wrf_project/notebooks/ftp.zip.uploader.v2.py >> /root/wrf_project/notebooks/logs/ftp_$(date +\%Y-\%m-\%d).log 2>&1
+
+
+
+
+
+edit: crontab -e
+list: crontab -l

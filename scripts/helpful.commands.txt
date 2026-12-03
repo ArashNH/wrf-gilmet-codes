@@ -1,0 +1,36 @@
+torify:
+```
+sudo dnf install epel-release
+sudo dnf install tor torsocks
+sudo systemctl start tor
+sudo systemctl enable tor
+sudo systemctl status tor
+chmod +x gfsdownloader.sh
+torify ./gfsdownloader.sh
+sudo systemctl stop tor
+sudo systemctl disable tor
+```
+
+zip:
+zip -r archive-name.zip folder-name/
+
+
+task scheduler:
+crontab -e
+0 1 * * * /usr/bin/timeout -k 5m 10h /path/to/your/scripts/run_pipeline.sh >> /path/to/your/scripts/pipeline_log.txt 2>&1
+
+How to Manually Stop a cron-scheduled Hanging Process:
+ps aux | grep run_pipeline.sh
+then,
+kill -9 <PID> (e.g. 14582)
+
+or forcefully kill any running instance of that script:
+pkill -9 -f run_pipeline.sh
+
+Set a timeout:
+0 2 * * * /usr/bin/timeout 3h /path/to/your/scripts/run_pipeline.sh >> /path/to/your/scripts/pipeline_log.txt 2>&1
+
+You can tell timeout to be highly aggressive by passing the -k (kill after) flag:
+0 2 * * * /usr/bin/timeout -k 5m 3h /path/to/your/scripts/run_pipeline.sh >> /path/to/your/scripts/pipeline_log.txt 2>&1
+(This sends a normal termination signal at 3 hours. If the script is still somehow alive 5 minutes later, it sends an unblockable `KILL` signal).
+

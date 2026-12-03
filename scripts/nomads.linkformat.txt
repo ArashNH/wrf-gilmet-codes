@@ -1,0 +1,10 @@
+https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t00z.pgrb2.0p25.f000&subregion=&leftlon=35&rightlon=71&toplat=50&bottomlat=19&dir=%2Fgfs.20251112%2F00%2Fatmos
+
+
+
+WPS Namelist: LON 36.75-70.75 (35-71)
+WPS Namelist : LAT: 19.1-49.9 (19-50)
+
+server: LON: 15-75, LAT: 15-55
+
+zip -r archive-name.zip folder-name/
