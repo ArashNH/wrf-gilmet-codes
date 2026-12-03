@@ -123,11 +123,10 @@ The script currently plots **15 map parameters**. Each has a `--plot-<ID>` flag.
 | Wind and humidity | 10 m wind + 2 m relative humidity | `10w2rh` | knots / % |
 | Convection | CAPE | `cape` | J/kg |
 
-### Parameter examples
 
 ### Animations
 
-Every parameter also gets an animated GIF of all its frames (`<ID>_animation.gif`, 2 s per frame), created at the end of each plotting step. Examples:
+Besides the static maps, `wrfplot` builds an animated GIF for every parameter: a loop through all hourly frames of the 84-hour forecast (2 s per frame), saved as `<ID>_animation.gif`. The IDs are listed under [Output parameters](#output-parameters). Three examples:
 
 <table>
   <tr>
@@ -136,6 +135,8 @@ Every parameter also gets an animated GIF of all its frames (`<ID>_animation.gif
     <td align="center"><b>10 m wind &amp; 2 m RH</b><br><img src="images/gifs/10w2rh.gif" width="260" alt="Animated 10 m wind and 2 m relative humidity forecast"></td>
   </tr>
 </table>
+
+### Parameter examples
 
 #### 2 m temperature — `T2m`
 
